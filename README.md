@@ -1,4 +1,4 @@
-# Three Havens Farm
+# Three Havens Farm (In Progress)
 
 A website built for a family-owned farm to showcase its animals, upcoming births, and products available for purchase.
 
