@@ -2,13 +2,11 @@
 
 A website built for a family-owned farm to showcase its animals, upcoming births, and products available for purchase.
 
-> **AI Usage Disclaimer:** AI tools were used as a development aid to help transform this website from its original college project into a fully functional website. AI assistance was used during development to expand functionality and improve the overall implementation.
-
 ## About the Project
 
 Three Havens Farm was originally developed as a college project. After graduating, I decided to take the project further by turning it into a real-world website for a family member's farm.
 
-The original concept was expanded with practical functionality to help manage farm animals, showcase upcoming births, and advertise products available for purchase.
+I decided to make the website functional with the assistance of AI so the website could be used to help manage farm animals, showcase upcoming births, and advertise products available for purchase.
 
 The website serves both as an informational platform for visitors and an administrative tool for managing farm information.
 
@@ -44,6 +42,7 @@ The website serves both as an informational platform for visitors and an adminis
 | HTML5 | Website structure |
 | CSS3 | Styling and layout |
 | Visual Studio Code | Development environment |
+| Claude | Coding Assistance |
 
 ## Project Background
 
