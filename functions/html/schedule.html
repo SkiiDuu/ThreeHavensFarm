@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <title>Add Goat</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="background">
+    <div class="navContainer">
+        <img class="navLogo" src="/img/logo.jpg" alt="Logo" />
+        <div class="navLinks">
+            <a href="welcome.html">Welcome Page</a>
+            <a href="events.html">Our Goats</a>
+            <a class="selected" id="schedule" href="schedule.html">Add Goat</a>
+        </div>
+        <a class="adminLogin" id="adminLogin" href="/login.html">Admin Login</a>
+        <a class="adminLogout" id="adminLogout" href="/logout">Admin Logout</a>
+    </div>
+    <h1 class="welcomeTitle">
+      Add Goat
+    </h1>
+    <div class="scheduleContainer">
+      <form action="/goats" method="POST">
+        <p>
+          <label for="name">Name </label>
+          <input type="text" name="name" id="name" size="50" placeholder="Florence" required />
+        </p>
+        <p>
+          <label for="birthday">Birthday </label>
+          <input type="date" name="birthday" id="birthday" required />
+        </p>
+        <p>
+          <label for="color">Color </label>
+          <input type="text" name="color" id="color" size="50" placeholder="Black and white marble" required />
+        </p>
+        <p>
+          <label for="status">Availability </label>
+          <select name="status" id="status" required>
+            <option value="Available">Available</option>
+            <option value="Reserved">Reserved</option>
+            <option value="Sold">Sold</option>
+            <option value="Not for sale">Not for sale</option>
+          </select>
+        </p>
+        <p>
+          <input type="submit" name="submit" id="submit" class="submit" value="Add Goat" />
+        </p>
+      </form>
+    </div>
+    <script src="/js/schedule.js"></script>
+  </body>
+</html>

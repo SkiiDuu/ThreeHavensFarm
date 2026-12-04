@@ -1,0 +1,82 @@
+doctype html
+html(lang="en-US")
+  head
+    title Our Goats
+    meta(charset="utf-8")
+    meta(
+      content="width=device-width, initial-scale=1" 
+      name="viewport"
+      )
+    link(
+      type="image/jpeg" 
+      href="/img/logo.jpg" 
+      rel="icon"
+      )
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a(href="welcome.html") Home Page
+        a.selected(href="goats.html") Our Goats
+        a(href="contact.html") Contact Us
+        // <a href="events.html">Events</a>
+        a#schedule.schedule(href="schedule.html") Schedule Event
+    h1.welcomeTitle Our Kids
+    .card
+      .cardText
+        h2.cardTitle Florence
+        p.cardBody Marble pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat.jpg"
+        )
+    .card.reverse
+      .cardText
+        h2.cardTitle Mavis
+        p.cardBody Solid pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat2.jpg"
+        )
+    h1.welcomeTitle Our Bucks
+    .card
+      .cardText
+        h2.cardTitle Dex
+        p.cardBody Marble pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat3.jpg"
+        )
+    .card.reverse
+      .cardText
+        h2.cardTitle Buck
+        p.cardBody Solid pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat.jpg"
+        )
+    h1.welcomeTitle Our Does
+    .card
+      .cardText
+        h2.cardTitle Rebar
+        p.cardBody Marble pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat3.jpg"
+        )
+    .card.reverse
+      .cardText
+        h2.cardTitle Mable
+        p.cardBody Solid pattern blah blah blah...
+      img.cardImg(
+        alt="Goat" 
+        src="/img/randGoat2.jpg"
+        )
+    script(src="/js/events.js")

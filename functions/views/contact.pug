@@ -1,0 +1,47 @@
+doctype html
+html(lang="en-US")
+  head
+    title Contact Us
+    meta(charset="utf-8")
+    meta(
+      content="width=device-width, initial-scale=1" 
+      name="viewport"
+      )
+    link(
+      type="image/jpeg" 
+      href="/img/logo.jpg" 
+      rel="icon"
+      )
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a(href="welcome.html") Home Page
+        a(href="goats.html") Our Goats
+        a.selected(href="contact.html") Contact Us
+        // <a href="events.html">Events</a>
+        a#schedule.schedule(href="schedule.html") Schedule Event
+      //
+        <a class="adminLogin" id="adminLogin" href="/login.html">Admin Login</a>
+         <a class="adminLogout" id="adminLogout" href="/logout">Admin Logout</a>
+    .card
+      .cardText
+        h2.cardTitle Contact Us
+        p.cardBody
+          | Phone Number: 763-222-3758
+          br
+          | Email: lmaga@landolakes.com
+          br
+          | Address: 7680 223rd Ave NW, Nowthen, MN, 55330
+      img.cardImg(
+        alt="Horses" 
+        src="/img/horses.jpg"
+        )
+    script(src="/js/welcome.js")

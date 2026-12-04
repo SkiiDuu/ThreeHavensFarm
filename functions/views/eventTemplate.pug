@@ -1,0 +1,22 @@
+doctype html
+head
+  title= event.name
+  meta(charset='utf-8')
+  link(rel='stylesheet' href='/css/style.css')
+body.background
+    .navContainer
+        img.navLogo(src='/img/logo.jpg' alt='Logo')
+        .navLinks
+            a(href='/welcome.html') Welcome Page
+            a(href='/events.html') Events
+            a#schedule.schedule(href='/schedule.html') Schedule Event
+            a.selected= event.name
+        a#adminLogin.adminLogin(href='/login.html') Admin Login
+        a#adminLogout.adminLogout(href='/logout') Admin Logout
+    h1.welcomeTitle= event.name
+    div.eventTemplate
+        p= "Date: " + event.date
+        p= "Time: " + event.start + " - " + event.end
+        p= "Location: " + event.location 
+        p= "Description: " + event.description
+    script(src='/js/eventTemplate.js')

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <title>Goat Kidding</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/img/logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/kidding.css" />
+    <link rel="stylesheet" href="/css/dialog.css" />
+  </head>
+  <script src="/js/nav.js"></script>
+  <body class="background">
+    <div class="navContainer">
+      <img class="navLogo" src="/img/logo.jpg" alt="Logo" />
+      <div class="navLinks">
+        <a href="welcome.html">Home Page</a>
+        <a class="selected" href="goatKidding.html">Goat Kidding</a>
+        <div class="dropdown">
+          <a href="#" class="dropdownToggle" onclick="return false;">Our Animals &#9662;</a>
+          <div class="dropdownMenu">
+            <a href="ourGoats.html">Our Goats</a>
+            <a href="ourChickens.html">Our Chickens</a>
+            <a href="ourEquine.html">Our Equine</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+
+    <h1 class="welcomeTitle">Goat Kidding</h1>
+    
+    <!-- shown by kidding.js only when an admin is logged in -->
+    <div class="kiddingActions" id="kiddingActions" hidden>
+      <a class="kiddingAddBtn" href="addKidding.html">Add Kid Prospect</a>
+    </div>
+
+    <div class="animalGrid" id="kiddingContainer"></div>
+
+    <script src="/js/kidding.js"></script>
+  </body>
+</html>

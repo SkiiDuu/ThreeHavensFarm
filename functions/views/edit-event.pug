@@ -1,0 +1,40 @@
+doctype html
+head
+  title Edit Page
+  meta(charset='utf-8')
+  link(rel='stylesheet' href='/css/style.css')
+body.background
+  .navContainer
+    img.navLogo(src='/img/logo.jpg' alt='Logo')
+    .navLinks
+      a(href='/welcome.html') Welcome Page
+      a(href='/events.html') Events
+      a#schedule(href='schedule.html') Schedule Event
+      a.selected Edit
+    a#adminLogin.adminLogin(href='/login.html') Admin Login
+    a#adminLogout.adminLogout(href='/logout') Admin Logout
+  h1.welcomeTitle
+    | Edit Event
+  .scheduleContainer
+    form(action=`/events/${event.id}` method="POST")
+      p
+        label(for='name') Name of event 
+        input#name(type='text' name='name' size='50' value=event.name required='')
+      p
+        label(for='date') Date 
+        input#date(type='date' name='date' size='50' value=event.date required='')
+      p
+        label(for='start') Start time 
+        input#start(type='time' name='start' size='50' value=event.start required='')
+      p
+        label(for='end') End time 
+        input#end(type='time' name='end' size='50' value=event.end required='')
+      p
+        label(for='location') Location 
+        input#location(name='location' type='text' size='50' value=event.location required='')
+      p
+        label(for='description') Description 
+        input#description(type='text' name='description' size='50' value=event.description required='')
+      p
+        input#submit.submit(type='submit' name='submit' size='50')
+  script(src='/js/schedule.js')

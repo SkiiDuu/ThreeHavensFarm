@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <title>Add Animal</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/img/logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <script src="/js/nav.js"></script>
+  <body class="background">
+    <div class="navContainer">
+      <img class="navLogo" src="/img/logo.jpg" alt="Logo" />
+      <div class="navLinks">
+        <a href="welcome.html">Home Page</a>
+        <a href="goatKidding.html">Goat Kidding</a>
+        <div class="dropdown">
+          <a href="#" class="dropdownToggle" onclick="return false;">Our Animals &#9662;</a>
+          <div class="dropdownMenu">
+            <a href="ourGoats.html">Our Goats</a>
+            <a href="ourChickens.html">Our Chickens</a>
+            <a href="ourEquine.html">Our Equine</a>
+          </div>
+        </div>
+        <a class="schedule" id="addAnimal" href="addAnimal.html">Add Animal</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <a class="adminLogin" id="adminLogin" href="/login.html">Admin Login</a>
+      <a class="adminLogout" id="adminLogout" href="/logout">Admin Logout</a>
+    </div>
+
+    <h1 class="welcomeTitle">Add Animal</h1>
+    <div class="scheduleContainer">
+      <form action="/animals" method="POST" enctype="multipart/form-data">
+        <p>
+          <label for="type">Animal type </label>
+          <select name="type" id="type" required>
+            <option value="Goat">Goat</option>
+            <option value="Chicken">Chicken</option>
+            <option value="Equine">Equine</option>
+          </select>
+        </p>
+        <p>
+          <label for="name">Name </label>
+          <input type="text" name="name" id="name" size="40" placeholder="Florence" required />
+        </p>
+        <p>
+          <label for="birthday">Birthday </label>
+          <input type="date" name="birthday" id="birthday" required />
+        </p>
+        <p>
+          <label for="color">Color </label>
+          <input type="text" name="color" id="color" size="40" placeholder="Black and white marble" required />
+        </p>
+        <p>
+          <label for="status">Availability </label>
+          <select name="status" id="status" required>
+            <option value="Available">Available</option>
+            <option value="Reserved">Reserved</option>
+            <option value="Sold">Sold</option>
+            <option value="Not for sale">Not for sale</option>
+          </select>
+        </p>
+        <p>
+          <label for="sex">Sex </label>
+          <select name="sex" id="sex" required>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+          </select>
+        </p>
+        <p>
+          <label for="photo">Photo </label>
+          <input type="file" name="photo" id="photo" accept="image/jpeg,image/png,image/webp,image/gif" required />
+        </p>
+        <p>
+          <input type="submit" id="submit" class="submit" value="Add Animal" />
+        </p>
+      </form>
+    </div>
+
+    <script src="/js/animals.js"></script>
+    <script>
+      const t = new URLSearchParams(location.search).get("type");
+      if (["Goat", "Chicken", "Equine"].includes(t)) {
+        document.getElementById("type").value = t;
+      }
+    </script>
+  </body>
+</html>

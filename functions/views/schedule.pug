@@ -1,0 +1,73 @@
+doctype html
+html(lang="en-US")
+  head
+    title Add Goat
+    meta(charset="utf-8")
+    meta(
+      content="width=device-width, initial-scale=1" 
+      name="viewport"
+      )
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a(href="welcome.html") Welcome Page
+        a(href="events.html") Our Goats
+        a#schedule.selected(href="schedule.html") Add Goat
+      a#adminLogin.adminLogin(href="/login.html") Admin Login
+      a#adminLogout.adminLogout(href="/logout") Admin Logout
+    h1.welcomeTitle Add Goat
+    .scheduleContainer
+      form(
+        method="POST" 
+        action="/goats"
+        )
+        p
+          label(for="name") Name
+          input#name(
+            required="" 
+            placeholder="Florence" 
+            size="50" 
+            name="name" 
+            type="text"
+            )
+        p
+          label(for="birthday") Birthday
+          input#birthday(
+            required="" 
+            name="birthday" 
+            type="date"
+            )
+        p
+          label(for="color") Color
+          input#color(
+            required="" 
+            placeholder="Black and white marble" 
+            size="50" 
+            name="color" 
+            type="text"
+            )
+        p
+          label(for="status") Availability
+          select#status(
+            required="" 
+            name="status"
+            )
+            option(value="Available") Available
+            option(value="Reserved") Reserved
+            option(value="Sold") Sold
+            option(value="Not for sale") Not for sale
+        p
+          input#submit.submit(
+            value="Add Goat" 
+            name="submit" 
+            type="submit"
+            )
+    script(src="/js/schedule.js")

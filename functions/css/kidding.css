@@ -1,0 +1,19 @@
+/* Extra styles for the Goat Kidding pages. Reuses animalGrid / animalCard / animalInfo from style.css */
+.kiddingActions { text-align: center; margin: 0 0 1.5rem; }
+.kiddingAddBtn {
+  display: inline-block; padding: .6rem 1.2rem; border-radius: 6px;
+  background: #3f5d3a; color: #fff; text-decoration: none; font-weight: 600;
+}
+.kiddingAddBtn:hover, .kiddingAddBtn:focus-visible { background: #2f472c; }
+
+.parentPhotos { display: flex; width: 100%; }
+.parentPhotos figure { flex: 1; margin: 0; text-align: center; min-width: 0; }
+.parentPhotos img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+.parentPhotos .noPhoto {
+  width: 100%; aspect-ratio: 1 / 1; display: flex; align-items: center;
+  justify-content: center; background: #ddd; color: #555; font-size: .9rem;
+}
+.parentPhotos figcaption { padding: .35rem .25rem 0; font-size: .9rem; overflow-wrap: anywhere; }
+.parentRole { font-weight: 600; }
+
+.formError { color: #b3261e; }

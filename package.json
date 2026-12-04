@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express-sessions": "^1.0.1",
+    "firebase-functions": "^7.4.0",
+    "multer": "^2.4.0",
+    "nodemailer": "^10.6.3",
+    "pug": "^3.0.4"
+  }
+}

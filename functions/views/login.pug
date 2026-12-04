@@ -1,0 +1,51 @@
+doctype html
+html(lang="en-US")
+  head
+    title Login Page
+    meta(charset="utf-8")
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a(href="welcome.html") Home Page
+        a(href="events.html") Our Goats
+      a.selectedLogin(href="/logout") Admin Login
+    h1.welcomeTitle Login to access editing
+    p#errorMsg.errorMsg Invalid username and/or password
+    .loginElements
+      form(
+        method="POST" 
+        action="/login"
+        )
+        p
+          label(for="username") Username
+          input#username(
+            required="" 
+            placeholder="Username" 
+            size="25" 
+            name="username" 
+            type="text"
+            )
+        p
+          label(for="password") Password
+          input#password(
+            required="" 
+            placeholder="Password" 
+            size="25" 
+            name="password" 
+            type="password"
+            )
+        p
+          input#submit.submit(
+            size="25" 
+            name="submit" 
+            type="submit"
+            )
+    script(src="/js/login.js")

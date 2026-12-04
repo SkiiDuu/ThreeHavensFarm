@@ -1,0 +1,40 @@
+doctype html
+html(lang="en-US")
+  head
+    title Our Goats
+    meta(charset="utf-8")
+    meta(
+      content="width=device-width, initial-scale=1" 
+      name="viewport"
+      )
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a(href="welcome.html") Home Page
+        a.selected(href="events.html") Our Goats
+        a#schedule.schedule(href="schedule.html") Add Goat
+        a(href="contact.html") Contact Us
+      a#adminLogin.adminLogin(href="/login.html") Admin Login
+      a#adminLogout.adminLogout(href="/logout") Admin Logout
+    h1.welcomeTitle Upcoming Events/Activies
+    .eventsElements
+      .stackImg
+        img.sideImg(
+          alt="Shed" 
+          src="/img/shed.jpg"
+          )
+      #eventContainer.eventContainer
+      .stackImg
+        img.sideImg(
+          alt="Coop" 
+          src="/img/coop.jpg"
+          )
+    script(src="/js/events.js")

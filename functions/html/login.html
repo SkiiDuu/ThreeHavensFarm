@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <title>Login Page</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <script src="/js/nav.js"></script>
+  <body class="background">
+    <div class="navContainer">
+        <img class="navLogo" src="/img/logo.jpg" alt="Logo" />
+        <div class="navLinks">
+            <a href="welcome.html">Home Page</a>
+        </div>
+        <a class="selectedLogin" href="/logout">Admin Login</a>
+    </div>
+    <h1 class="welcomeTitle">
+      Login to access editing
+    </h1>
+    <p id="errorMsg" class="errorMsg">Invalid username and/or password</p>
+    <div class="loginElements">
+      <form action="/login" method="POST">
+        <p>
+          <label for="username">Username</label>
+          <input
+            type="text"
+            name="username"
+            id="username"
+            size="25"
+            placeholder="Username"
+            required
+          />
+        </p>
+        <p>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            size="25"
+            placeholder="Password"
+            required
+          />
+        </p>
+        <p>
+          <input
+            type="submit"
+            name="submit"
+            id="submit"
+            size="25"
+            class="submit"
+          />
+        </p>
+      </form>
+    </div>
+    <script src="/js/login.js"></script>
+  </body>
+</html>

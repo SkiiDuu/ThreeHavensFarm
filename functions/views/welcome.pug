@@ -1,0 +1,102 @@
+doctype html
+html(lang="en-US")
+  head
+    title Home Page
+    meta(charset="utf-8")
+    meta(
+      content="width=device-width, initial-scale=1" 
+      name="viewport"
+      )
+    link(
+      type="image/jpeg" 
+      href="/img/logo.jpg" 
+      rel="icon"
+      )
+    link(
+      href="/css/style.css" 
+      rel="stylesheet"
+      )
+  body.background
+    .navContainer
+      img.navLogo(
+        alt="Logo" 
+        src="/img/logo.jpg"
+        )
+      .navLinks
+        a.selected(href="welcome.html") Home Page
+        a(href="goats.html") Our Goats
+        a(href="contact.html") Contact Us
+        // <a href="events.html">Events</a>
+        a#schedule.schedule(href="schedule.html") Schedule Event
+      //
+        <a class="adminLogin" id="adminLogin" href="/login.html">Admin Login</a>
+         <a class="adminLogout" id="adminLogout" href="/logout">Admin Logout</a>
+    .card
+      .cardText
+        h2.cardTitle Welcome!
+        p.cardBody
+          | Three Havens is a family farm situated in Nowthen, Minnesota. Established in 2024. Then other details are here that are helpful....
+      img.cardImg(
+        alt="Horses" 
+        src="/img/horses.jpg"
+        )
+    .card.reverse
+      .cardText
+        h2.cardTitle Mohair
+        p.cardBody
+          | Heres is text either describing what mohair is or giving details about it that people would be interested in...
+      img.cardImg(
+        alt="Goats" 
+        src="/img/goats.jpg"
+        )
+    .card
+      .cardText
+        h2.cardTitle Eggs
+        p.cardBody Farm fresh eggs sourced from our x amount of hens, and other details here and such....
+      img.cardImg(
+        alt="Coop" 
+        src="/img/coop.jpg"
+        )
+    .card.reverse
+      .cardText
+        h2.cardTitle Goat Milk Soap
+        p.cardBody Details here about florence soaps and other things such as asdfa.sdf.asd.f...
+      img.cardImg(
+        alt="Barn" 
+        src="/img/barn.jpg"
+        )
+    //
+      <h1 class="welcomeTitle">
+       Welcome to Three Havens Farm !
+       </h1>
+       
+       <div class="welcomeElements">
+       <div class="stackImg">
+       <img class="sideImg" src="/img/barn.jpg" alt="Barn" />
+       <img class="sideImg" src="/img/lessons.jpg" alt="Lessons" />
+       </div>
+       <div class="welcomeText">
+       <p class="welcomeParagraph">
+       Three Havens is a family farm situated in Nowthen, Minnesota. We offer a variety of family-friendly activities and events. Established in 2024, the farm is ran by native Minnesotans who have a passion for providing the community with fun and interactive experiences.
+       </p>
+       <ul class="welcomeList"> 
+       Products Available For Purchase:
+       <li>Farm Fresh Eggs</li>
+       <li>Goat Milk Soap</li>
+       <li>Mohair
+       <ul>
+       <li>Raw</li>
+       <li>Washed</li>
+       <li>Dyed</li>
+       <li>Roving</li>
+       <li>Yarn</li>
+       </ul>
+       </li>
+       </ul>
+       </div>
+       <div class="stackImg">
+       <img class="sideImg" src="/img/horses.jpg" alt="Horses" />
+       <img class="sideImg" src="/img/goats.jpg" alt="Goats" />
+       </div>
+       </div>
+    script(src="/js/welcome.js")

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <title>Add Kid Prospect</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/img/logo.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/kidding.css" />
+  </head>
+  <script src="/js/nav.js"></script>
+  <body class="background">
+    <div class="navContainer">
+      <img class="navLogo" src="/img/logo.jpg" alt="Logo" />
+      <div class="navLinks">
+        <a href="welcome.html">Home Page</a>
+        <a href="goatKidding.html">Goat Kidding</a>
+        <div class="dropdown">
+          <a href="#" class="dropdownToggle" onclick="return false;">Our Animals &#9662;</a>
+          <div class="dropdownMenu">
+            <a href="ourGoats.html">Our Goats</a>
+            <a href="ourChickens.html">Our Chickens</a>
+            <a href="ourEquine.html">Our Equine</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+
+    <h1 class="welcomeTitle">Add Kid Prospect</h1>
+    <div class="scheduleContainer">
+      <form id="kiddingForm">
+        <p>
+          <label for="sire">Sire (male) </label>
+          <select name="sireId" id="sire" required>
+            <option value="">Loading...</option>
+          </select>
+        </p>
+        <p>
+          <label for="dam">Dam (female) </label>
+          <select name="damId" id="dam" required>
+            <option value="">Loading...</option>
+          </select>
+        </p>
+        <p>
+          <label for="dueDate">Due date </label>
+          <input type="date" name="dueDate" id="dueDate" required />
+        </p>
+        <p class="formError" id="formError" role="alert" hidden></p>
+        <p>
+          <input type="submit" id="submit" class="submit" value="Add Prospect" />
+        </p>
+      </form>
+    </div>
+
+    <script src="/js/kidding.js"></script>
+  </body>
+</html>
